@@ -48,10 +48,10 @@ public class BavariaModeParameters extends ModeParameters {
 		parameters.carPassenger.betaInVehicleTravelTime_u_min = -0.069976;
 
 		// PT
-		parameters.pt.alpha_u = 1.2;
+		parameters.pt.alpha_u = 1.1;  // was 1.2
 		parameters.pt.betaLineSwitch_u = -0.417658;
-		parameters.pt.betaInVehicleTime_u_min = -0.015501;
-		parameters.pt.betaWaitingTime_u_min = -0.011801;
+		parameters.pt.betaInVehicleTime_u_min = -0.025;  // was -0.015501
+		parameters.pt.betaWaitingTime_u_min = -0.03;     // was -0.011801
 
 		parameters.bavariaPt.betaDrivingPermit_u = -0.531426;
 		parameters.bavariaPt.onlyBus_u = -0.2;    // was -1.416309;
@@ -71,8 +71,7 @@ public class BavariaModeParameters extends ModeParameters {
 		parameters.drt.betaAccessEgressTime_u_min = 0;
 
 		// Feeder DRT
-		parameters.bavariaDrt.feederBonus_u = 1.5;
-
+		parameters.bavariaDrt.feederBonus_u = 2.0;
 		return parameters;
 	}
 }
