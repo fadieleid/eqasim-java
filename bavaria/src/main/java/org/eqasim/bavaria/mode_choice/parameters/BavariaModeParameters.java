@@ -51,27 +51,27 @@ public class BavariaModeParameters extends ModeParameters {
 		parameters.pt.alpha_u = 2.15;  // was 1.2
 		parameters.pt.betaLineSwitch_u = -0.417658;
 		parameters.pt.betaInVehicleTime_u_min = -0.025;  // was -0.015501
-		parameters.pt.betaWaitingTime_u_min = -0.03;     // was -0.011801
+		parameters.pt.betaWaitingTime_u_min = -0.011;     // was -0.011801 // was -0.03
 
 		parameters.bavariaPt.betaDrivingPermit_u = -0.531426;
-		parameters.bavariaPt.onlyBus_u = -1.45;    // was -1.416309;
+		parameters.bavariaPt.onlyBus_u = -1.7;    // was -1.416309;
 
 		// Bike
-		parameters.bike.alpha_u = -1.65; // -2.927596; -0.5
+		parameters.bike.alpha_u = -1.9; // -2.927596; -0.5
 		parameters.bike.betaTravelTime_u_min = -0.093485;
 
 		// Walk
-		parameters.walk.alpha_u = 1.8; // 1.685152;
+		parameters.walk.alpha_u = 1.5; // 1.685152;
 		parameters.walk.betaTravelTime_u_min = -0.162285;
 
 		// DRT
-		parameters.drt.alpha_u = 0.7;
+		parameters.drt.alpha_u = 0.5;
 		parameters.drt.betaTravelTime_u_min = -0.15;
 		parameters.drt.betaWaitingTime_u_min = -0.15;
 		parameters.drt.betaAccessEgressTime_u_min = 0;
 
 		// Feeder DRT
-		parameters.bavariaDrt.feederBonus_u = 2.0;
+		parameters.bavariaDrt.feederBonus_u = 2.23;
 		return parameters;
 	}
 }
