@@ -39,7 +39,7 @@ public class BavariaModeParameters extends ModeParameters {
 		parameters.referenceEuclideanDistance_km = 4.4;
 
 		// Car
-		parameters.car.alpha_u = 0.7; // -0.201465; // 0.4
+		parameters.car.alpha_u = 0.8; // -0.201465; // 0.4
 		parameters.car.betaTravelTime_u_min = -0.042431;
 
 		// Car passenger
@@ -57,16 +57,16 @@ public class BavariaModeParameters extends ModeParameters {
 		parameters.bavariaPt.onlyBus_u = -1.9;    // was -1.416309;
 
 		// Bike
-		parameters.bike.alpha_u = -2.0; // -2.927596; -0.5
+		parameters.bike.alpha_u = -2.2; // -2.927596; -0.5
 		parameters.bike.betaTravelTime_u_min = -0.093485;
 
 		// Walk
-		parameters.walk.alpha_u = 1.3; // 1.685152;
+		parameters.walk.alpha_u = 1.2; // 1.685152;
 		parameters.walk.betaTravelTime_u_min = -0.162285;
 
 		// DRT
-		parameters.drt.alpha_u = 0.35;
-		parameters.drt.betaTravelTime_u_min = -0.15;
+		parameters.drt.alpha_u = 0.25;
+		parameters.drt.betaTravelTime_u_min = -0.10;
 		parameters.drt.betaWaitingTime_u_min = -0.15;
 		parameters.drt.betaAccessEgressTime_u_min = 0;
 
