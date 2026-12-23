@@ -48,7 +48,7 @@ public class BavariaModeParameters extends ModeParameters {
 		parameters.carPassenger.betaInVehicleTravelTime_u_min = -0.069976;
 
 		// PT
-		parameters.pt.alpha_u = 2.2;  // was 1.2
+		parameters.pt.alpha_u = 2.15;  // was 1.2
 		parameters.pt.betaLineSwitch_u = -0.417658;
 		parameters.pt.betaInVehicleTime_u_min = -0.025;  // was -0.015501
 		parameters.pt.betaWaitingTime_u_min = -0.011;     // was -0.011801 // was -0.03
