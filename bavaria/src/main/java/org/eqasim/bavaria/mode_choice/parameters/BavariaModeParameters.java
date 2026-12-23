@@ -66,7 +66,7 @@ public class BavariaModeParameters extends ModeParameters {
 
 		// DRT
 		parameters.drt.alpha_u = 0.25;
-		parameters.drt.betaTravelTime_u_min = -0.10;
+		parameters.drt.betaTravelTime_u_min = -0.15;
 		parameters.drt.betaWaitingTime_u_min = -0.15;
 		parameters.drt.betaAccessEgressTime_u_min = 0;
 
