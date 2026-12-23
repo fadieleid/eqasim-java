@@ -39,40 +39,39 @@ public class BavariaModeParameters extends ModeParameters {
 		parameters.referenceEuclideanDistance_km = 4.4;
 
 		// Car
-		parameters.car.alpha_u = 0.4; // -0.201465;
+		parameters.car.alpha_u = 0.8; // -0.201465; // 0.4
 		parameters.car.betaTravelTime_u_min = -0.042431;
 
 		// Car passenger
-		parameters.carPassenger.alpha_u = -1.4; // -1.713201;
+		parameters.carPassenger.alpha_u = -1.6; // -1.713201;  // -1.4
 		parameters.carPassenger.betaDrivingPermit_u = -0.835542;
 		parameters.carPassenger.betaInVehicleTravelTime_u_min = -0.069976;
 
 		// PT
-		parameters.pt.alpha_u = 1.5;
+		parameters.pt.alpha_u = 2.15;  // was 1.2
 		parameters.pt.betaLineSwitch_u = -0.417658;
-		parameters.pt.betaInVehicleTime_u_min = -0.015501;
-		parameters.pt.betaWaitingTime_u_min = -0.011801;
+		parameters.pt.betaInVehicleTime_u_min = -0.025;  // was -0.015501
+		parameters.pt.betaWaitingTime_u_min = -0.011;     // was -0.011801 // was -0.03
 
 		parameters.bavariaPt.betaDrivingPermit_u = -0.531426;
-		parameters.bavariaPt.onlyBus_u = -0.1;    // was -1.416309;
+		parameters.bavariaPt.onlyBus_u = -1.9;    // was -1.416309;
 
 		// Bike
-		parameters.bike.alpha_u = -1.2; // -2.927596; -0.5
+		parameters.bike.alpha_u = -2.2; // -2.927596; -0.5
 		parameters.bike.betaTravelTime_u_min = -0.093485;
 
 		// Walk
-		parameters.walk.alpha_u = 1.8; // 1.685152;
+		parameters.walk.alpha_u = 1.2; // 1.685152;
 		parameters.walk.betaTravelTime_u_min = -0.162285;
 
 		// DRT
-		parameters.drt.alpha_u = 0.7;
+		parameters.drt.alpha_u = 0.25;
 		parameters.drt.betaTravelTime_u_min = -0.15;
 		parameters.drt.betaWaitingTime_u_min = -0.15;
 		parameters.drt.betaAccessEgressTime_u_min = 0;
 
 		// Feeder DRT
-		parameters.bavariaDrt.feederBonus_u = 1.5;
-
+		parameters.bavariaDrt.feederBonus_u = 2.23;
 		return parameters;
 	}
 }
